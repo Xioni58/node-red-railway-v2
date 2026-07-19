@@ -1,7 +1,0 @@
-{
-  "name": "node-red-railway-private",
-  "version": "1.0.0",
-  "dependencies": {
-    "node-red": "*"
-  }
-}
